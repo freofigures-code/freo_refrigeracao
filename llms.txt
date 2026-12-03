@@ -1,0 +1,34 @@
+# Freo Refrigeração & Lavadoras
+
+> Assistência técnica de máquina de lavar, lava e seca e geladeira das marcas Samsung, LG, Brastemp, Consul e Electrolux. Atendimento direto com o técnico Ronaldo (mais de 13 anos de experiência). Atende o ABCD e a região central de São Paulo. Todos os serviços têm garantia. Orçamento pelo WhatsApp: (11) 95277-4296.
+
+Fatos principais:
+- Nome: Freo Refrigeração & Lavadoras (Freo)
+- Responsável / técnico: Ronaldo
+- Experiência: mais de 13 anos no ramo
+- Equipamentos: máquinas de lavar, lava e seca, geladeiras
+- Marcas: Samsung, LG, Brastemp, Consul, Electrolux
+- Garantia: todos os serviços realizados têm garantia
+- Contato: WhatsApp +55 11 95277-4296 (https://wa.me/5511952774296)
+- Região atendida: todo o ABCD (Santo André, São Bernardo do Campo, São Caetano do Sul, Diadema) e região central de São Paulo
+- Idioma: português do Brasil
+
+## Páginas
+- [Página inicial](https://freorefrigeracao.com.br/): serviços, marcas, processo, caso real antes/durante/depois e perguntas frequentes
+- [Serviços](https://freorefrigeracao.com.br/#solucoes): lista de serviços realizados
+- [Como funciona](https://freorefrigeracao.com.br/#como-funciona): do contato ao serviço concluído
+- [Caso real antes e depois](https://freorefrigeracao.com.br/#antes-depois): higienização completa de uma máquina de lavar
+- [Perguntas frequentes](https://freorefrigeracao.com.br/#faq): marcas, garantia, higienização, orçamento
+
+## Serviços
+- Conserto de máquina de lavar e lava e seca
+- Assistência técnica de geladeira (refrigeração e funcionamento)
+- Troca de placas e componentes eletrônicos
+- Higienização interna com desmontagem
+- Troca de borracha da porta
+- Troca de mangueiras de entrada e saída
+- Diagnóstico de vazamento de água, barulhos excessivos e falhas eletrônicas
+
+## Opcional
+- [Versão completa para IAs](https://freorefrigeracao.com.br/llms-full.txt)
+- [Sitemap](https://freorefrigeracao.com.br/sitemap.xml)
